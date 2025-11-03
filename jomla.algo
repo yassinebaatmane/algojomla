@@ -1,0 +1,29 @@
+Algorithm jomla
+Variables
+    ch: character
+    nbChar, nbWords, nbVowels: integer
+Begin
+    nbChar ← 0
+    nbWords ← 1
+    nbVowels ← 0
+
+    Read(ch)
+
+    While ch <> '.' Do
+        nbChar ← nbChar + 1
+
+        If ch = ' ' Then
+            nbWords ← nbWords + 1
+        EndIf
+
+        If ch in ['a','e','i','o','u','A','E','I','O','U'] Then
+            nbVowels ← nbVowels + 1
+        EndIf
+
+        Read(ch)
+    EndWhile
+
+    Write("Length of sentence: ", nbChar)
+    Write("Number of words: ", nbWords)
+    Write("Number of vowels: ", nbVowels)
+End
